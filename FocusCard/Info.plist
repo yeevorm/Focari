@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIconFile</key>
+	<string>FocusCardIcon60x60@2x.png</string>
+	<key>CFBundleIconFiles</key>
+	<array>
+		<string>FocusCardIcon20x20</string>
+		<string>FocusCardIcon29x29</string>
+		<string>FocusCardIcon40x40</string>
+		<string>FocusCardIcon60x60</string>
+	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>CFBundleURLName</key>
+			<string>com.example.focari.today</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>focari-dev</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

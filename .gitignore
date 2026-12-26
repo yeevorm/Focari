@@ -1,0 +1,42 @@
+# Xcode and local builds
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.xcarchive
+*.xcresult
+*.dSYM*
+*.ipa
+*.log
+
+# Local credentials and signing
+.env*
+*.env
+*Secrets*.swift
+secrets*.json
+ServiceAccount*.json
+*.xcconfig.local
+*.local.xcconfig
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.pem
+*.key
+*.cer
+*.keychain*
+*.storekit
+
+# Release materials, separate projects and user data
+/ReleasePreparation/
+/firmware/
+/Supabase_cloud_server/
+*.m4a
+*.sqlite*
+*.zip

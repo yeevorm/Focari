@@ -1,0 +1,1078 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20DDC8EE30B78F0200AEAC0F /* FocusCardWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 20DDC8ED30B78F0200AEAC0F /* FocusCardWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		20DE04BC30CB4DAD005C111D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20DE04BB30CB4DAD005C111D /* WidgetKit.framework */; };
+		20DE04BE30CB4DAD005C111D /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20DE04BD30CB4DAD005C111D /* SwiftUI.framework */; };
+		20DE04C930CB4DAF005C111D /* FocariWatchWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 20DE04B930CB4DAD005C111D /* FocariWatchWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		20DE05CD30CB540E005C111D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20DE04BB30CB4DAD005C111D /* WidgetKit.framework */; };
+		20DE05CE30CB540E005C111D /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20DE04BD30CB4DAD005C111D /* SwiftUI.framework */; };
+		20DE05D930CB540F005C111D /* FocariWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 20DE05CC30CB540E005C111D /* FocariWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		20EBD75A3035EF2300733859 /* FocusCard_iOS_InboxStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EBD7593035EF2300733859 /* FocusCard_iOS_InboxStore.swift */; };
+		20EBD75C3035EF4000733859 /* FocusCard_iOS_QuickCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EBD75B3035EF4000733859 /* FocusCard_iOS_QuickCaptureView.swift */; };
+		20EBD75E3035EF4D00733859 /* FocusCard_iOS_CaptureIdeaIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EBD75D3035EF4D00733859 /* FocusCard_iOS_CaptureIdeaIntent.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		20DDC8EF30B78F0200AEAC0F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20BA6F5C2FFA509A0022C33A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 20DDC8EC30B78F0200AEAC0F;
+			remoteInfo = "FocusCardWatch Watch App";
+		};
+		20DDC98430B793B400AEAC0F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20BA6F5C2FFA509A0022C33A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 20BA6F632FFA509A0022C33A;
+			remoteInfo = FocusCard;
+		};
+		20DE04C730CB4DAF005C111D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20BA6F5C2FFA509A0022C33A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 20DE04B830CB4DAD005C111D;
+			remoteInfo = FocariWatchWidgetsExtension;
+		};
+		20DE05D730CB540F005C111D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20BA6F5C2FFA509A0022C33A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 20DE05CB30CB540E005C111D;
+			remoteInfo = FocariWidgetsExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		20DDC8FB30B78F0400AEAC0F /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				20DDC8EE30B78F0200AEAC0F /* FocusCardWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DE04CA30CB4DAF005C111D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				20DE04C930CB4DAF005C111D /* FocariWatchWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DE05DA30CB540F005C111D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				20DE05D930CB540F005C111D /* FocariWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		20BA6F642FFA509A0022C33A /* FocusCard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusCard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		20DDC8ED30B78F0200AEAC0F /* FocusCardWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FocusCardWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		20DDC93F30B7925C00AEAC0F /* CaptureTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CaptureTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		20DE04B930CB4DAD005C111D /* FocariWatchWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FocariWatchWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		20DE04BB30CB4DAD005C111D /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		20DE04BD30CB4DAD005C111D /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		20DE052330CB4EB6005C111D /* FocusCardWatch-Watch-App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "FocusCardWatch-Watch-App-Info.plist"; sourceTree = "<group>"; };
+		20DE05CC30CB540E005C111D /* FocariWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FocariWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		20DE063930CB5424005C111D /* FocariWidgetsExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FocariWidgetsExtension.entitlements; sourceTree = "<group>"; };
+		20EBD7593035EF2300733859 /* FocusCard_iOS_InboxStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusCard_iOS_InboxStore.swift; sourceTree = "<group>"; };
+		20EBD75B3035EF4000733859 /* FocusCard_iOS_QuickCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusCard_iOS_QuickCaptureView.swift; sourceTree = "<group>"; };
+		20EBD75D3035EF4D00733859 /* FocusCard_iOS_CaptureIdeaIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusCard_iOS_CaptureIdeaIntent.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		20153E34300D34D600C3B322 /* Exceptions for "FocusCard" folder in "FocusCard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 20BA6F632FFA509A0022C33A /* FocusCard */;
+		};
+		20DE04CE30CB4DAF005C111D /* Exceptions for "FocariWatchWidgets" folder in "FocariWatchWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 20DE04B830CB4DAD005C111D /* FocariWatchWidgetsExtension */;
+		};
+		20DE05DE30CB540F005C111D /* Exceptions for "FocariWidgets" folder in "FocariWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 20DE05CB30CB540E005C111D /* FocariWidgetsExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		20BA6F662FFA509A0022C33A /* FocusCard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				20153E34300D34D600C3B322 /* Exceptions for "FocusCard" folder in "FocusCard" target */,
+			);
+			path = FocusCard;
+			sourceTree = "<group>";
+		};
+		20DDC8F130B78F0200AEAC0F /* FocusCardWatch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "FocusCardWatch Watch App";
+			sourceTree = "<group>";
+		};
+		20DDC94030B7925C00AEAC0F /* CaptureTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CaptureTests;
+			sourceTree = "<group>";
+		};
+		20DE04BF30CB4DAD005C111D /* FocariWatchWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				20DE04CE30CB4DAF005C111D /* Exceptions for "FocariWatchWidgets" folder in "FocariWatchWidgetsExtension" target */,
+			);
+			path = FocariWatchWidgets;
+			sourceTree = "<group>";
+		};
+		20DE05CF30CB540E005C111D /* FocariWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				20DE05DE30CB540F005C111D /* Exceptions for "FocariWidgets" folder in "FocariWidgetsExtension" target */,
+			);
+			path = FocariWidgets;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000001 /* CaptureShared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CaptureShared;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		20BA6F612FFA509A0022C33A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DDC8EA30B78F0200AEAC0F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DDC93C30B7925C00AEAC0F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DE04B630CB4DAD005C111D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20DE04BE30CB4DAD005C111D /* SwiftUI.framework in Frameworks */,
+				20DE04BC30CB4DAD005C111D /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DE05C930CB540E005C111D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20DE05CE30CB540E005C111D /* SwiftUI.framework in Frameworks */,
+				20DE05CD30CB540E005C111D /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		20BA6F5B2FFA509A0022C33A = {
+			isa = PBXGroup;
+			children = (
+				20DE063930CB5424005C111D /* FocariWidgetsExtension.entitlements */,
+				20DE052330CB4EB6005C111D /* FocusCardWatch-Watch-App-Info.plist */,
+				CA0000000000000000000001 /* CaptureShared */,
+				20BA6F662FFA509A0022C33A /* FocusCard */,
+				20DDC8F130B78F0200AEAC0F /* FocusCardWatch Watch App */,
+				20DDC94030B7925C00AEAC0F /* CaptureTests */,
+				20DE04BF30CB4DAD005C111D /* FocariWatchWidgets */,
+				20DE05CF30CB540E005C111D /* FocariWidgets */,
+				20DE04BA30CB4DAD005C111D /* Frameworks */,
+				20BA6F652FFA509A0022C33A /* Products */,
+				20EBD7593035EF2300733859 /* FocusCard_iOS_InboxStore.swift */,
+				20EBD75B3035EF4000733859 /* FocusCard_iOS_QuickCaptureView.swift */,
+				20EBD75D3035EF4D00733859 /* FocusCard_iOS_CaptureIdeaIntent.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		20BA6F652FFA509A0022C33A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20BA6F642FFA509A0022C33A /* FocusCard.app */,
+				20DDC8ED30B78F0200AEAC0F /* FocusCardWatch Watch App.app */,
+				20DDC93F30B7925C00AEAC0F /* CaptureTests.xctest */,
+				20DE04B930CB4DAD005C111D /* FocariWatchWidgetsExtension.appex */,
+				20DE05CC30CB540E005C111D /* FocariWidgetsExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		20DE04BA30CB4DAD005C111D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				20DE04BB30CB4DAD005C111D /* WidgetKit.framework */,
+				20DE04BD30CB4DAD005C111D /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		20BA6F632FFA509A0022C33A /* FocusCard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20BA6F6F2FFA509B0022C33A /* Build configuration list for PBXNativeTarget "FocusCard" */;
+			buildPhases = (
+				20BA6F602FFA509A0022C33A /* Sources */,
+				20BA6F612FFA509A0022C33A /* Frameworks */,
+				20BA6F622FFA509A0022C33A /* Resources */,
+				20DDC8FB30B78F0400AEAC0F /* Embed Watch Content */,
+				20DE05DA30CB540F005C111D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				20DDC8F030B78F0200AEAC0F /* PBXTargetDependency */,
+				20DE05D830CB540F005C111D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				20BA6F662FFA509A0022C33A /* FocusCard */,
+				CA0000000000000000000001 /* CaptureShared */,
+			);
+			name = FocusCard;
+			packageProductDependencies = (
+			);
+			productName = FocusCard;
+			productReference = 20BA6F642FFA509A0022C33A /* FocusCard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		20DDC8EC30B78F0200AEAC0F /* FocusCardWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20DDC8F830B78F0400AEAC0F /* Build configuration list for PBXNativeTarget "FocusCardWatch Watch App" */;
+			buildPhases = (
+				20DDC8E930B78F0200AEAC0F /* Sources */,
+				20DDC8EA30B78F0200AEAC0F /* Frameworks */,
+				20DDC8EB30B78F0200AEAC0F /* Resources */,
+				20DE04CA30CB4DAF005C111D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				20DE04C830CB4DAF005C111D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				20DDC8F130B78F0200AEAC0F /* FocusCardWatch Watch App */,
+				CA0000000000000000000001 /* CaptureShared */,
+			);
+			name = "FocusCardWatch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "FocusCardWatch Watch App";
+			productReference = 20DDC8ED30B78F0200AEAC0F /* FocusCardWatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		20DDC93E30B7925C00AEAC0F /* CaptureTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20DDC94330B7925C00AEAC0F /* Build configuration list for PBXNativeTarget "CaptureTests" */;
+			buildPhases = (
+				20DDC93B30B7925C00AEAC0F /* Sources */,
+				20DDC93C30B7925C00AEAC0F /* Frameworks */,
+				20DDC93D30B7925C00AEAC0F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CA0000000000000000000002 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				20DDC94030B7925C00AEAC0F /* CaptureTests */,
+			);
+			name = CaptureTests;
+			packageProductDependencies = (
+			);
+			productName = CaptureTests;
+			productReference = 20DDC93F30B7925C00AEAC0F /* CaptureTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		20DE04B830CB4DAD005C111D /* FocariWatchWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20DE04CD30CB4DAF005C111D /* Build configuration list for PBXNativeTarget "FocariWatchWidgetsExtension" */;
+			buildPhases = (
+				20DE04B530CB4DAD005C111D /* Sources */,
+				20DE04B630CB4DAD005C111D /* Frameworks */,
+				20DE04B730CB4DAD005C111D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				20DE04BF30CB4DAD005C111D /* FocariWatchWidgets */,
+			);
+			name = FocariWatchWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = FocariWatchWidgetsExtension;
+			productReference = 20DE04B930CB4DAD005C111D /* FocariWatchWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		20DE05CB30CB540E005C111D /* FocariWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20DE05DD30CB540F005C111D /* Build configuration list for PBXNativeTarget "FocariWidgetsExtension" */;
+			buildPhases = (
+				20DE05C830CB540E005C111D /* Sources */,
+				20DE05C930CB540E005C111D /* Frameworks */,
+				20DE05CA30CB540E005C111D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				20DE05CF30CB540E005C111D /* FocariWidgets */,
+			);
+			name = FocariWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = FocariWidgetsExtension;
+			productReference = 20DE05CC30CB540E005C111D /* FocariWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		20BA6F5C2FFA509A0022C33A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					20BA6F632FFA509A0022C33A = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					20DDC8EC30B78F0200AEAC0F = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					20DDC93E30B7925C00AEAC0F = {
+						TestTargetID = 20BA6F632FFA509A0022C33A;
+						CreatedOnToolsVersion = 27.2;
+					};
+					20DE04B830CB4DAD005C111D = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					20DE05CB30CB540E005C111D = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = 20BA6F5F2FFA509A0022C33A /* Build configuration list for PBXProject "FocusCard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 20BA6F5B2FFA509A0022C33A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 20BA6F652FFA509A0022C33A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				20BA6F632FFA509A0022C33A /* FocusCard */,
+				20DDC8EC30B78F0200AEAC0F /* FocusCardWatch Watch App */,
+				20DDC93E30B7925C00AEAC0F /* CaptureTests */,
+				20DE04B830CB4DAD005C111D /* FocariWatchWidgetsExtension */,
+				20DE05CB30CB540E005C111D /* FocariWidgetsExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		20BA6F622FFA509A0022C33A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DDC8EB30B78F0200AEAC0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DDC93D30B7925C00AEAC0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DE04B730CB4DAD005C111D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DE05CA30CB540E005C111D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		20BA6F602FFA509A0022C33A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20EBD75A3035EF2300733859 /* FocusCard_iOS_InboxStore.swift in Sources */,
+				20EBD75E3035EF4D00733859 /* FocusCard_iOS_CaptureIdeaIntent.swift in Sources */,
+				20EBD75C3035EF4000733859 /* FocusCard_iOS_QuickCaptureView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DDC8E930B78F0200AEAC0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DDC93B30B7925C00AEAC0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DE04B530CB4DAD005C111D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20DE05C830CB540E005C111D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		20DDC8F030B78F0200AEAC0F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 20DDC8EC30B78F0200AEAC0F /* FocusCardWatch Watch App */;
+			targetProxy = 20DDC8EF30B78F0200AEAC0F /* PBXContainerItemProxy */;
+		};
+		20DE04C830CB4DAF005C111D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 20DE04B830CB4DAD005C111D /* FocariWatchWidgetsExtension */;
+			targetProxy = 20DE04C730CB4DAF005C111D /* PBXContainerItemProxy */;
+		};
+		20DE05D830CB540F005C111D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 20DE05CB30CB540E005C111D /* FocariWidgetsExtension */;
+			targetProxy = 20DE05D730CB540F005C111D /* PBXContainerItemProxy */;
+		};
+		CA0000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 20BA6F632FFA509A0022C33A /* FocusCard */;
+			targetProxy = 20DDC98430B793B400AEAC0F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		20BA6F6D2FFA509B0022C33A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		20BA6F6E2FFA509B0022C33A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		20BA6F702FFA509B0022C33A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = FocusCardIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_STANDALONE_ICON_BEHAVIOR = all;
+				CODE_SIGN_ENTITLEMENTS = FocusCard/FocusCard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusCard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Focari;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Show your events for today and the next 6 days so you can pick them into your Top 3. Focari only reads your calendar and never changes it.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record a thought and save its original audio in your Capture inbox.";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Show upcoming reminders so you can pick them into your Top 3, and save a capture as a reminder when you tap Add to Reminders. Focari never edits or deletes your existing reminders.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Turn your saved recordings into editable text on this iPhone using Apple speech recognition.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 26.5;
+			};
+			name = Debug;
+		};
+		20BA6F712FFA509B0022C33A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = FocusCardIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_STANDALONE_ICON_BEHAVIOR = all;
+				CODE_SIGN_ENTITLEMENTS = FocusCard/FocusCard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusCard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Focari;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Show your events for today and the next 6 days so you can pick them into your Top 3. Focari only reads your calendar and never changes it.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record a thought and save its original audio in your Capture inbox.";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Show upcoming reminders so you can pick them into your Top 3, and save a capture as a reminder when you tap Add to Reminders. Focari never edits or deletes your existing reminders.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Turn your saved recordings into editable text on this iPhone using Apple speech recognition.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 26.5;
+			};
+			name = Release;
+		};
+		20DDC8F930B78F0400AEAC0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = FocusCardIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_STANDALONE_ICON_BEHAVIOR = all;
+				CODE_SIGN_ENTITLEMENTS = "FocusCardWatch Watch App/FocusCardWatch Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "FocusCardWatch-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Focari;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record thoughts and send them to your iPhone inbox.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.focari.ios;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		20DDC8FA30B78F0400AEAC0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = FocusCardIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_STANDALONE_ICON_BEHAVIOR = all;
+				CODE_SIGN_ENTITLEMENTS = "FocusCardWatch Watch App/FocusCardWatch Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "FocusCardWatch-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Focari;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record thoughts and send them to your iPhone inbox.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.focari.ios;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		20DDC94430B7925C00AEAC0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios.tests;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TEST_TARGET_NAME = FocusCard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusCard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FocusCard";
+			};
+			name = Debug;
+		};
+		20DDC94530B7925C00AEAC0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios.tests;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TEST_TARGET_NAME = FocusCard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusCard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FocusCard";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		20DE04CB30CB4DAF005C111D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocariWatchWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocariWatchWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios.watchkitapp.FocariWatchWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		20DE04CC30CB4DAF005C111D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocariWatchWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocariWatchWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios.watchkitapp.FocariWatchWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		20DE05DB30CB540F005C111D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FocariWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocariWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocariWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios.FocariWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		20DE05DC30CB540F005C111D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FocariWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocariWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocariWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.focari.ios.FocariWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20BA6F5F2FFA509A0022C33A /* Build configuration list for PBXProject "FocusCard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20BA6F6D2FFA509B0022C33A /* Debug */,
+				20BA6F6E2FFA509B0022C33A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20BA6F6F2FFA509B0022C33A /* Build configuration list for PBXNativeTarget "FocusCard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20BA6F702FFA509B0022C33A /* Debug */,
+				20BA6F712FFA509B0022C33A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20DDC8F830B78F0400AEAC0F /* Build configuration list for PBXNativeTarget "FocusCardWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20DDC8F930B78F0400AEAC0F /* Debug */,
+				20DDC8FA30B78F0400AEAC0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20DDC94330B7925C00AEAC0F /* Build configuration list for PBXNativeTarget "CaptureTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20DDC94430B7925C00AEAC0F /* Debug */,
+				20DDC94530B7925C00AEAC0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20DE04CD30CB4DAF005C111D /* Build configuration list for PBXNativeTarget "FocariWatchWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20DE04CB30CB4DAF005C111D /* Debug */,
+				20DE04CC30CB4DAF005C111D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20DE05DD30CB540F005C111D /* Build configuration list for PBXNativeTarget "FocariWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20DE05DB30CB540F005C111D /* Debug */,
+				20DE05DC30CB540F005C111D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 20BA6F5C2FFA509A0022C33A /* Project object */;
+}

@@ -1,0 +1,86 @@
+{
+  "privacy": [
+    {
+      "id": "storage",
+      "title": "Your content",
+      "body": "Your tasks, focus history, recordings, transcripts, translations and preferences are stored in the app on your devices. Focari does not require an account and does not send this content to a developer-operated server."
+    },
+    {
+      "id": "watch",
+      "title": "iPhone and Apple Watch",
+      "body": "Apple WatchConnectivity transfers tasks and focus state between your paired devices. Watch recordings and completion records are queued for delivery to iPhone. Delivery can be delayed while devices are disconnected or in the background. A synced Watch recording can be removed from Watch without deleting its iPhone copy."
+    },
+    {
+      "id": "speech",
+      "title": "Transcription and translation",
+      "body": "Recordings are transcribed on compatible iPhones using Apple SpeechAnalyzer and SpeechTranscriber. Text translation uses Apple’s Translation framework. Language models may need to be downloaded from Apple. Supported languages and availability depend on your device and installed models. The app has no cloud transcription fallback."
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar and Reminders",
+      "body": "Import to Top 3 reads your events and incomplete reminders for the next 7 days on this iPhone, only when you open it. Focari adds a reminder only when you tap Add to Reminders, and can later update that same reminder; it never edits or deletes your other reminders. Add to Calendar opens Apple’s event editor, and the event is saved only if you confirm it there. Calendar and Reminders data is not sent to a developer-operated server."
+    },
+    {
+      "id": "sharing",
+      "title": "Copying and sharing",
+      "body": "Copy places the selected text on the system clipboard. Share sends the text or audio you choose to the app or destination you select. That destination’s privacy practices apply to the copy you share."
+    },
+    {
+      "id": "deletion",
+      "title": "Retention and deletion",
+      "body": "You can delete a capture on iPhone to remove its local text, saved translation and associated audio. Watch copies are managed separately. Removing a synced Watch copy does not remove the iPhone copy. Previously exported copies and device backups are not deleted by these actions. Tasks, summaries, preferences and synchronization records remain in local app storage; there is no automatic expiry. Deleting the app removes its local container on that device; offloading the app keeps its data. Device backups and restores follow your Apple backup settings."
+    },
+    {
+      "id": "permissions",
+      "title": "Permissions and tracking",
+      "body": "Microphone access is used to record when you start a capture. Notification permission is used for focus completion reminders. Calendar and Reminders access are each requested only when you first use them. You can change permissions in system Settings. This version includes no advertising or third-party analytics SDK, and does not track you across other companies’ apps or websites."
+    }
+  ],
+  "support": [
+    {
+      "id": "focus",
+      "title": "Start a focus session",
+      "body": "On iPhone, open Today and Start Focus, choose a task or a free focus, then select a duration. On Watch, tap Start Focus to select a task and duration. Pause, resume or finish from either device when connected."
+    },
+    {
+      "id": "import",
+      "title": "Import from Calendar or Reminders",
+      "body": "Plan later days in Apple Calendar or Reminders. On the day, tap Import next to Top 3 in Today to see events and reminders for the next 7 days, plus overdue reminders. Tick what you want to work on today; it fills empty Top 3 slots and never replaces a task you’ve written. Connect Calendar and Reminders separately — you only need the one you use."
+    },
+    {
+      "id": "widgets",
+      "title": "Widgets",
+      "body": "Add the Top 3 widget to your iPhone Home Screen or Lock Screen to see today’s tasks. On Apple Watch, add the Quick Capture complication to start a recording from your watch face."
+    },
+    {
+      "id": "record",
+      "title": "Record and transcribe",
+      "body": "Start Capture and tap Stop & Save when finished. For a Watch recording, wait for it to appear in the iPhone Capture inbox. Open the capture, choose the spoken language and transcribe. You can edit the resulting text; original audio is kept until you delete the capture."
+    },
+    {
+      "id": "title",
+      "title": "Turn a capture into a task",
+      "body": "Open a capture and give it a short title — one action, like “Prepare intro video”. For a long capture, tap a sentence to use it as the title, then trim it. The title is what appears in Top 3, Reminders or Calendar; Reminders and Calendar also get the full capture as notes. From the capture or its ⋯ menu, choose Add to Today, Add to Reminders (pick a date and optional time) or Add to Calendar. Sending a capture doesn’t archive it; tick it when you’re done with it."
+    },
+    {
+      "id": "pending",
+      "title": "A recording is waiting to sync",
+      "body": "Keep both paired devices nearby and open Focari on each. Use Retry sync in the Watch waiting list. Background delivery may take time. Keep unsynced recordings on Watch until you can open the iPhone copy. Do not uninstall the app to troubleshoot unsynced recordings."
+    },
+    {
+      "id": "language",
+      "title": "Transcription or translation is unavailable",
+      "body": "Check that the selected language is supported on your iPhone. Connect to the internet for the first language-model download and allow enough storage. Review transcripts against the original recording, especially mixed-language recordings."
+    },
+    {
+      "id": "notifications",
+      "title": "Focus reminders",
+      "body": "Enable notifications for Focari in iPhone and Watch settings. The end-of-focus reminder appears on the device where you started the session. A session started on iPhone may be forwarded to Watch while iPhone is locked. Reminders are Time Sensitive; if one is silenced by a Focus, allow Time Sensitive notifications for Focari in that Focus."
+    },
+    {
+      "id": "text",
+      "title": "Share text and audio",
+      "body": "Open a capture’s actions to copy text, share text or share the recording. A translation has its own copy and share actions. If the receiving app rejects shared text, use Copy and paste into that app."
+    }
+  ]
+}
